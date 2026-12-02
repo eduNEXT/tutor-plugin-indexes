@@ -23,3 +23,11 @@
   maintainer: The Open edX Community
   description: >
     The Open Analytics Reference System.
+
+- name: edunext-patches
+  src: 'git+ssh://git@github.com/eduNEXT/tutor-contrib-edunext-patches.git@teak'
+  url: 'https://github.com/eduNEXT/tutor-contrib-edunext-patches'
+  author: eduNEXT
+  maintainer: eduNEXT
+  description: >
+    Patches shared by every eduNEXT client (edx-platform, legacy MFEs and frontend-base site apps). Private repository: installed through SSH.
