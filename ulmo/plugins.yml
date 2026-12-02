@@ -45,3 +45,11 @@
   maintainer: The Open edX Community
   description: >
     An experimental Open edX plugin for AI-powered educational workflows.
+
+- name: edunext-patches
+  src: 'git+ssh://git@github.com/eduNEXT/tutor-contrib-edunext-patches.git@ulmo'
+  url: 'https://github.com/eduNEXT/tutor-contrib-edunext-patches'
+  author: eduNEXT
+  maintainer: eduNEXT
+  description: >
+    Patches shared by every eduNEXT client (edx-platform, legacy MFEs and frontend-base site apps). Private repository: installed through SSH.
