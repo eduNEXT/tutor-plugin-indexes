@@ -55,7 +55,7 @@
     Tutor plugin by eduNEXT that brings modern, token-based theming to Open edX Micro-Frontends (MFEs) through the Frontend Plugin Framework (plugin slots).
 
 - name: edunext-patches
-  src: 'git+ssh://git@github.com/eduNEXT/tutor-contrib-edunext-patches.git@v22.0.0b1'
+  src: 'git+ssh://git@github.com/eduNEXT/tutor-contrib-edunext-patches.git@verawood'
   url: 'https://github.com/eduNEXT/tutor-contrib-edunext-patches'
   author: eduNEXT
   maintainer: eduNEXT
